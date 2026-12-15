@@ -15,7 +15,7 @@ RUN bun install --frozen-lockfile
 COPY . .
 RUN bun run build
 
-FROM golang:1.27.4-alpine3.24@sha256:0a5f7fe796599ff487605987432e7619ae45beeb2fba4c2ce0b907879932aebf AS build
+FROM golang:1.27.5-alpine3.24@sha256:73ccbb50bd7aee45389a12248d61e76f144a841429551fd6208201b535b09868 AS build
 WORKDIR /src
 ENV CGO_ENABLED=0
 ARG RAILWAY_GIT_COMMIT_SHA=unknown
